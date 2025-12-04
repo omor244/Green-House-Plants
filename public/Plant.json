@@ -1,0 +1,122 @@
+[
+    {
+        "plantId": 1,
+        "plantName": "Snake Plant",
+        "category": "Air Purifier",
+        "price": 18,
+        "rating": 4.8,
+        "availableStock": 10,
+        "careLevel": "Easy",
+        "description": "The Snake Plant (Sansevieria trifasciata), also known as Mother-in-Law’s Tongue, is one of the most resilient and low-maintenance indoor plants. It thrives in both bright and low-light conditions, making it ideal for any home or office. Its tall, sword-like leaves have beautiful variegated patterns of green and yellow. Apart from being aesthetically pleasing, it is an excellent air purifier—capable of removing toxins such as formaldehyde and benzene from the air. Snake Plants prefer dry soil, so water sparingly and allow the soil to dry completely between waterings. This hardy plant can survive occasional neglect and is perfect for beginners.",
+        "image": "https://i.ibb.co.com/84RfnhRL/1.webp",
+        "providerName": "UrbanGreen Studio"
+    },
+    {
+        "plantId": 2,
+        "plantName": "Peace Lily",
+        "category": "Flowering",
+        "price": 22,
+        "rating": 4.7,
+        "availableStock": 8,
+        "careLevel": "Medium",
+        "description": "The Peace Lily (Spathiphyllum) is a stunning indoor plant recognized for its lush green leaves and elegant white flowers. It is known to bloom multiple times a year, adding a serene beauty to your interior spaces. Peace Lilies thrive in low to moderate light and help purify the air by removing harmful toxins such as ammonia and trichloroethylene. They prefer slightly moist soil—neither too dry nor waterlogged. When the leaves start to droop, it’s a sign that the plant needs water. This graceful plant symbolizes peace, purity, and renewal, making it a wonderful gift and a perfect plant for homes and offices alike.",
+        "image": "https://i.ibb.co.com/RpRSsnX8/2.jpg",
+        "providerName": "LeafyNest"
+    },
+    {
+        "plantId": 3,
+        "plantName": "Areca Palm",
+        "category": "Tropical",
+        "price": 35,
+        "rating": 4.9,
+        "availableStock": 12,
+        "careLevel": "Medium",
+        "description": "The Areca Palm (Dypsis lutescens) brings a lush tropical atmosphere to any indoor setting. Its feathery, arching fronds create a soft, elegant look that complements modern interiors beautifully. Native to Madagascar, the Areca Palm thrives in bright, indirect sunlight and prefers humid conditions. It is known for its powerful air-purifying abilities, filtering out toxins and improving humidity levels naturally. Keep the soil consistently moist during the growing season but ensure proper drainage to prevent root rot. Regular misting helps the palm flourish in drier indoor climates. This plant not only enhances your space visually but also promotes a fresher, healthier indoor environment.",
+        "image": "https://i.ibb.co.com/Cs2M4W1J/3.jpg",
+        "providerName": "GreenAura"
+    },
+    {
+        "plantId": 4,
+        "plantName": "ZZ Plant",
+        "category": "Low Light",
+        "price": 25,
+        "rating": 4.8,
+        "availableStock": 15,
+        "careLevel": "Easy",
+        "description": "The ZZ Plant (Zamioculcas zamiifolia) is a highly durable and stylish houseplant known for its shiny, dark green leaves and strong resistance to neglect. It can thrive in low-light conditions, making it ideal for offices, bedrooms, or areas with minimal sunlight. This drought-tolerant plant stores water in its thick rhizomes, allowing it to survive long periods without watering. ZZ Plants require minimal care—simply water once every few weeks when the soil is completely dry. They also improve indoor air quality by filtering pollutants. Its sleek, modern appearance makes it a favorite among interior decorators and plant lovers alike.",
+        "image": "https://i.ibb.co.com/gM3WJgHC/4.webp",
+        "providerName": "UrbanGreen Studio"
+    },
+    {
+        "plantId": 5,
+        "plantName": "Spider Plant",
+        "category": "Air Purifier",
+        "price": 16,
+        "rating": 4.5,
+        "availableStock": 18,
+        "careLevel": "Easy",
+        "description": "The Spider Plant (Chlorophytum comosum) is a classic indoor favorite beloved for its easy care and graceful arching leaves. Its long, narrow foliage with white stripes creates a cascading effect, perfect for hanging baskets or shelves. Spider Plants are known for producing small offshoots or 'babies' that can be easily propagated into new plants. They are also powerful natural air purifiers that remove toxins like carbon monoxide and formaldehyde. This hardy plant thrives in indirect sunlight and prefers moderate watering—allowing the soil to dry slightly between waterings. It’s one of the best beginner-friendly plants for brightening any room.",
+        "image": "https://i.ibb.co.com/mxVQdKK/5.webp",
+        "providerName": "NatureCorner"
+    },
+    {
+        "plantId": 6,
+        "plantName": "Rubber Plant",
+        "category": "Foliage",
+        "price": 28,
+        "rating": 4.0,
+        "availableStock": 9,
+        "careLevel": "Medium",
+        "description": "The Rubber Plant (Ficus elastica) is a bold and elegant indoor plant with large, glossy leaves that make a dramatic statement in any space. Its deep green foliage, sometimes tinged with burgundy, gives a lush, luxurious feel. This plant prefers bright, indirect sunlight and well-draining soil. Water when the top inch of soil feels dry, and wipe the leaves occasionally to maintain their natural shine. Besides its visual appeal, the Rubber Plant helps filter indoor air, creating a cleaner environment. With proper care, it can grow into a tall indoor tree that becomes the centerpiece of your home décor.",
+        "image": "https://i.ibb.co.com/j9JCgpYg/6.webp",
+        "providerName": "LeafyNest"
+    },
+    {
+        "plantId": 7,
+        "plantName": "Monstera Deliciosa",
+        "category": "Tropical",
+        "price": 40,
+        "rating": 5.0,
+        "availableStock": 7,
+        "careLevel": "Medium",
+        "description": "The Monstera Deliciosa, often called the Swiss Cheese Plant, is one of the most iconic tropical plants for modern interiors. Its large, glossy leaves develop natural holes or splits, creating a unique and eye-catching pattern. Native to Central America, the Monstera thrives in bright, indirect light and enjoys a bit of humidity. It grows quickly and can be trained to climb a moss pole for a jungle-like aesthetic. Besides its stunning looks, it’s an effective air purifier and mood booster. Regular pruning and occasional misting will keep this plant healthy and vibrant. Perfect for plant lovers who want a bold, tropical vibe indoors.",
+        "image": "https://i.ibb.co.com/zV8Qx78b/7.webp",
+        "providerName": "GreenAura"
+    },
+    {
+        "plantId": 8,
+        "plantName": "Aloe Vera",
+        "category": "Succulent",
+        "price": 15,
+        "rating": 4.4,
+        "availableStock": 20,
+        "careLevel": "Easy",
+        "description": "Aloe Vera is a well-known succulent famous for its medicinal and skin-healing properties. The thick, fleshy leaves contain a cooling gel often used for burns, cuts, and skincare. This plant thrives in bright sunlight and requires minimal watering—making it ideal for busy individuals. Overwatering can cause root rot, so ensure the soil dries completely before watering again. Aloe Vera prefers sandy, well-draining soil and does well on sunny windowsills or balconies. Besides its health benefits, it also helps purify indoor air. This multifunctional plant is both practical and attractive, making it a staple in many homes.",
+        "image": "https://i.ibb.co.com/yn0SpVpC/8.jpg",
+        "providerName": "EcoLeaf Store"
+    },
+    {
+        "plantId": 9,
+        "plantName": "Boston Fern",
+        "category": "Hanging",
+        "price": 24,
+        "rating": 4.5,
+        "availableStock": 11,
+        "careLevel": "Hard",
+        "description": "The Boston Fern (Nephrolepis exaltata) is a lush, classic plant that adds vibrant greenery to any indoor space. Its long, arching fronds give a soft, feathery texture that looks stunning in hanging planters. Boston Ferns love humidity and indirect sunlight, making them ideal for bathrooms or kitchens. Regular misting keeps the fronds from drying out, and consistent watering ensures their health. Known for their air-purifying properties, they effectively remove indoor pollutants like formaldehyde and xylene. Although slightly more demanding, their graceful charm makes them worth the effort for plant enthusiasts seeking a full, tropical look.",
+        "image": "https://i.ibb.co.com/jksC1PQt/9.webp",
+        "providerName": "NatureCorner"
+    },
+    {
+        "plantId": 10,
+        "plantName": "Pothos Golden",
+        "category": "Climber",
+        "price": 19,
+        "rating": 4.9,
+        "availableStock": 14,
+        "careLevel": "Easy",
+        "description": "Pothos Golden (Epipremnum aureum) is one of the most popular indoor plants due to its fast growth, heart-shaped leaves, and striking golden variegation. It can be grown in pots, hanging baskets, or allowed to trail down shelves and furniture. Pothos is incredibly easy to care for—it thrives in both bright and low light and can tolerate irregular watering. Its ability to filter toxins such as formaldehyde makes it a great air purifier. To promote bushier growth, trim the vines regularly and occasionally wipe the leaves clean. This versatile, low-maintenance climber adds a refreshing, vibrant touch to any indoor space.",
+        "image": "https://i.ibb.co.com/TBCwP1Lz/10.png",
+        "providerName": "UrbanGreen Studio"
+    }
+]

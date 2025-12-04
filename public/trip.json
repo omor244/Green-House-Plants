@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "Watering Tips",
+        "description": "Most indoor plants, including hardy ones like the Snake Plant, prefer moderate watering. Always check the soil before watering — if the top inch feels dry, it’s time to water. Avoid letting water sit in the pot’s saucer, as this can cause root rot. During the summer months, plants may need water once every 5 to 7 days, while in winter, watering every 10 to 14 days is enough. Using room-temperature water is ideal. Remember, it’s better to underwater slightly than overwater."
+    },
+    {
+        "id": 2,
+        "title": "Sunlight & Placement",
+        "description": "Proper sunlight exposure helps indoor plants grow healthy and vibrant. Place your air-purifying plants near bright, indirect sunlight — such as beside a window with filtered light. The Snake Plant and other easy-care varieties thrive in low to medium light conditions. Avoid placing plants in direct afternoon sunlight as it can burn their leaves. Rotate the pots every few weeks to ensure even growth and prevent plants from leaning toward one direction."
+    },
+    {
+        "id": 3,
+        "title": "Fertilizing & Growth",
+        "description": "Fertilizing your indoor plants gives them essential nutrients for growth and vibrant leaves. Use a balanced liquid fertilizer (10-10-10 or 20-20-20) diluted to half strength once every 4–6 weeks during spring and summer, when plants grow most actively. Avoid fertilizing during the winter months as most indoor plants enter a resting phase. Clean the leaves regularly with a damp cloth to remove dust and help the plant absorb more light for better photosynthesis."
+    }
+]
